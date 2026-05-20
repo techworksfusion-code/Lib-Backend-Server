@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "seatNumber": "01",
+    "row": 1,
+    "column": 1,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 2,
+    "seatNumber": "02",
+    "row": 1,
+    "column": 2,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 3,
+    "seatNumber": "03",
+    "row": 1,
+    "column": 3,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 4,
+    "seatNumber": "04",
+    "row": 1,
+    "column": 4,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 5,
+    "seatNumber": "05",
+    "row": 1,
+    "column": 5,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 6,
+    "seatNumber": "06",
+    "row": 1,
+    "column": 6,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 7,
+    "seatNumber": "07",
+    "row": 2,
+    "column": 1,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 8,
+    "seatNumber": "08",
+    "row": 2,
+    "column": 2,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 9,
+    "seatNumber": "09",
+    "row": 2,
+    "column": 3,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 10,
+    "seatNumber": "10",
+    "row": 2,
+    "column": 4,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 11,
+    "seatNumber": "11",
+    "row": 2,
+    "column": 5,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 12,
+    "seatNumber": "12",
+    "row": 2,
+    "column": 6,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 13,
+    "seatNumber": "13",
+    "row": 3,
+    "column": 1,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 14,
+    "seatNumber": "14",
+    "row": 3,
+    "column": 2,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 15,
+    "seatNumber": "15",
+    "row": 3,
+    "column": 3,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 16,
+    "seatNumber": "16",
+    "row": 3,
+    "column": 4,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 17,
+    "seatNumber": "17",
+    "row": 3,
+    "column": 5,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 18,
+    "seatNumber": "18",
+    "row": 3,
+    "column": 6,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 19,
+    "seatNumber": "19",
+    "row": 4,
+    "column": 1,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  },
+  {
+    "id": 20,
+    "seatNumber": "20",
+    "row": 4,
+    "column": 2,
+    "status": "available",
+    "memberId": null,
+    "memberName": null
+  }
+]

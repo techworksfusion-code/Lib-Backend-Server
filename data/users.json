@@ -1,0 +1,12 @@
+[
+  {
+    "username": "admin",
+    "email": "shaktirajiv1967@gmail.com",
+    "role": "admin",
+    "isVerified": true,
+    "createdAt": "2026-05-18T09:00:29.317Z",
+    "updatedAt": "2026-05-19T08:09:08.813Z",
+    "passwordHash": "449f9c8653a9a26d3a4910208d532ce6:d01dc86fa2ba7f397f8b98141cc5e8ff6f06535f7a0fe366864cfe7f2853fdfc63d0416762f7901f6b08b76b5139cbb78862de03d2ece5e87822bf08f343cd0d",
+    "id": 1
+  }
+]

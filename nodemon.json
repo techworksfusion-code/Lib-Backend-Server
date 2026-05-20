@@ -1,0 +1,1 @@
+﻿{"ignore":["backend/baileys/sessions/**","data/**","*.json"],"ext":"js,mjs,cjs"}

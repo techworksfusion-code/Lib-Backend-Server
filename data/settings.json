@@ -1,0 +1,21 @@
+[
+  {
+    "libraryName": "Shanvi Study Centre",
+    "ownerName": "Shanvi Sharma",
+    "phone": "+91 8882643593",
+    "address": "123 Main Street, City, State 12345",
+    "monthlyFee": 600,
+    "totalSeats": 20,
+    "workingHours": "9:00 AM - 8:00 PM",
+    "currency": "INR",
+    "whatsappAutomation": {
+      "enabled": false,
+      "messageTemplate": "Namaste {name} Ji\n\nAapki Shanvi Study Centre Library ki fees due ho gayi hai.\n\nSeat No: {seatNumber}\nAmount: {amount}\nDue Date: {dueDate}\n\nFees jama karein apni seat continue rakhne ke liye.\n\n- Shanvi Study Centre"
+    },
+    "features": {
+      "attendance": true,
+      "expenses": true,
+      "whatsappReminders": true
+    }
+  }
+]
